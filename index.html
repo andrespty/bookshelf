@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Digital Bookshelf</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page">
+    <header class="header">
+      <div class="masthead">
+        <h1 id="shelf-title">Bookshelf</h1>
+        <div class="masthead-right">
+          <div class="stats" id="stats"></div>
+          <span class="sep" aria-hidden="true">/</span>
+          <div class="view-toggle" role="group" aria-label="View mode">
+            <button id="btn-shelf" class="active" type="button">Shelf</button>
+            <button id="btn-tbr" type="button">TBR</button>
+            <button id="btn-dnf" type="button">DNF</button>
+          </div>
+          <span class="sep" aria-hidden="true">/</span>
+          <button id="btn-filter-toggle" class="filter-toggle" type="button" aria-expanded="false" aria-controls="filter-drawer">
+            Filter +
+          </button>
+        </div>
+      </div>
+
+      <div id="filter-drawer" class="filter-drawer" hidden>
+        <input id="search-input" type="search" placeholder="Search title, author..." aria-label="Search books" />
+
+        <div class="filter-group">
+          <select id="status-filter" aria-label="Filter by status">
+            <option value="all">All status</option>
+            <option value="reading">Reading</option>
+            <option value="read">Finished</option>
+          </select>
+
+          <select id="year-filter" aria-label="Filter by year">
+            <option value="all">All years</option>
+          </select>
+
+          <select id="tag-filter" aria-label="Filter by tag" hidden>
+            <option value="all">All topics</option>
+          </select>
+
+          <select id="sort-select" aria-label="Sort books">
+            <option value="custom">Sort: Custom order</option>
+            <option value="recent">Sort: Recent</option>
+            <option value="rating-desc">Sort: Highest rated</option>
+            <option value="rating-asc">Sort: Lowest rated</option>
+            <option value="title">Sort: Title A–Z</option>
+          </select>
+
+          <button id="btn-reset" class="reset-btn" type="button" hidden>Reset</button>
+        </div>
+      </div>
+    </header>
+
+    <main id="library-root" class="library-root"></main>
+
+    <footer class="footer">
+      <p class="footer-quote">
+        “Off-hours, yes. But time to think?”
+        <span class="footer-attrib">— Ray Bradbury, <em>Fahrenheit 451</em></span>
+      </p>
+      <p class="footer-motto">A book isn’t finished when you close it.</p>
+    </footer>
+  </div>
+
+  <!-- Reading journal modal -->
+  <div id="modal-backdrop" class="modal-backdrop" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button id="modal-close" class="modal-close" type="button" aria-label="Close">&times;</button>
+      <div class="modal-body">
+        <div id="modal-cover" class="modal-cover"></div>
+        <div class="modal-details">
+          <div id="modal-status-badge" class="status-pill"></div>
+          <h2 id="modal-title"></h2>
+          <p id="modal-author" class="modal-author"></p>
+          <div id="modal-meta" class="modal-meta"></div>
+          <div id="modal-tags" class="modal-tags"></div>
+          <div class="modal-notes-wrap">
+            <h3>Notes</h3>
+            <p id="modal-notes" class="modal-notes"></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="books.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
