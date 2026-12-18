@@ -62,18 +62,18 @@ window.BOOKSHELF_DATA = {
       "isbn": "052553654X",
       "cover": "covers/digital-minimalism-choosing-a-focused-life-in-a-noisy-world.jpg",
       "yearRead": 2026,
-      "status": "reading",
-      "format": "Ebook",
-      "pages": 302,
-      "rating": 0,
-      "tags": [],
-      "notes": "",
       "reads": [
         {
           "started": "2026-12-13",
           "finished": ""
         }
-      ]
+      ],
+      "status": "reading",
+      "format": "Ebook",
+      "pages": 302,
+      "rating": 0,
+      "tags": [],
+      "notes": ""
     },
     {
       "title": "Fahrenheit 451",
@@ -84,13 +84,13 @@ window.BOOKSHELF_DATA = {
       "reads": [
         {
           "started": "2026-12-09",
-          "finished": ""
+          "finished": "2026-12-17"
         }
       ],
-      "status": "reading",
+      "status": "read",
       "format": "Print",
       "pages": 208,
-      "rating": 0,
+      "rating": 4,
       "tags": [],
       "notes": ""
     },
@@ -361,25 +361,6 @@ window.BOOKSHELF_DATA = {
       "notes": ""
     },
     {
-      "title": "Dark Age (Red Rising Saga, #5)",
-      "author": "Pierce Brown",
-      "isbn": "9780425285954",
-      "cover": "covers/dark-age-red-rising-saga-5.jpg",
-      "yearRead": 2026,
-      "status": "reading",
-      "format": "Ebook",
-      "pages": 704,
-      "rating": 0,
-      "tags": [],
-      "notes": "",
-      "reads": [
-        {
-          "started": "2026-08-11",
-          "finished": ""
-        }
-      ]
-    },
-    {
       "title": "Iron Gold (Red Rising Saga, #4)",
       "author": "Pierce Brown",
       "isbn": "",
@@ -395,6 +376,20 @@ window.BOOKSHELF_DATA = {
       "format": "Ebook",
       "pages": 602,
       "rating": 3,
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "title": "Dark Age (Red Rising Saga, #5)",
+      "author": "Pierce Brown",
+      "isbn": "9780425285954",
+      "cover": "covers/dark-age-red-rising-saga-5.jpg",
+      "yearRead": 2026,
+      "reads": [],
+      "status": "tbr",
+      "format": "Ebook",
+      "pages": 704,
+      "rating": 0,
       "tags": [],
       "notes": ""
     },
@@ -439,25 +434,6 @@ window.BOOKSHELF_DATA = {
       "notes": ""
     },
     {
-      "title": "Shadow and Bone (Shadow and Bone, #1)",
-      "author": "Leigh Bardugo",
-      "isbn": "9780805094596",
-      "cover": "covers/shadow-and-bone-shadow-and-bone-1.jpg",
-      "yearRead": 2025,
-      "reads": [
-        {
-          "started": "",
-          "finished": "2025-04-17"
-        }
-      ],
-      "status": "read",
-      "format": "Ebook",
-      "pages": 358,
-      "rating": 2,
-      "tags": [],
-      "notes": ""
-    },
-    {
       "title": "The Will of the Many (Hierarchy, #1)",
       "author": "James Islington",
       "isbn": "9781982141196",
@@ -494,20 +470,6 @@ window.BOOKSHELF_DATA = {
       "rating": 5,
       "tags": [],
       "notes": ""
-    },
-    {
-      "title": "The 7 Habits of Highly Effective People: Powerful Lessons in Personal Change",
-      "author": "Stephen R. Covey",
-      "isbn": "9780743269513",
-      "cover": "covers/the-7-habits-of-highly-effective-people-powerful-lessons-in-pers.jpg",
-      "yearRead": null,
-      "status": "read",
-      "format": "Print",
-      "pages": 372,
-      "rating": 5,
-      "tags": [],
-      "notes": "",
-      "reads": []
     },
     {
       "title": "Blood Over Bright Haven",
@@ -623,6 +585,25 @@ window.BOOKSHELF_DATA = {
       "notes": ""
     },
     {
+      "title": "Shadow and Bone (Shadow and Bone, #1)",
+      "author": "Leigh Bardugo",
+      "isbn": "9780805094596",
+      "cover": "covers/shadow-and-bone-shadow-and-bone-1.jpg",
+      "yearRead": 2025,
+      "reads": [
+        {
+          "started": "",
+          "finished": "2025-04-17"
+        }
+      ],
+      "status": "read",
+      "format": "Ebook",
+      "pages": 358,
+      "rating": 2,
+      "tags": [],
+      "notes": ""
+    },
+    {
       "title": "It Ends with Us (It Ends with Us, #1)",
       "author": "Colleen Hoover",
       "isbn": "",
@@ -632,6 +613,20 @@ window.BOOKSHELF_DATA = {
       "format": "Print",
       "pages": 373,
       "rating": 0,
+      "tags": [],
+      "notes": "",
+      "reads": []
+    },
+    {
+      "title": "The 7 Habits of Highly Effective People: Powerful Lessons in Personal Change",
+      "author": "Stephen R. Covey",
+      "isbn": "9780743269513",
+      "cover": "covers/the-7-habits-of-highly-effective-people-powerful-lessons-in-pers.jpg",
+      "yearRead": null,
+      "status": "read",
+      "format": "Print",
+      "pages": 372,
+      "rating": 5,
       "tags": [],
       "notes": "",
       "reads": []
