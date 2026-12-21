@@ -5,6 +5,48 @@ window.BOOKSHELF_DATA = {
   "subtitle": "A quiet shelf of books I've read and am reading.",
   "books": [
     {
+      "title": "Four Thousand Weeks",
+      "author": "Oliver Burkeman",
+      "isbn": "9780374715243",
+      "cover": "covers/four-thousand-weeks.jpg",
+      "yearRead": null,
+      "reads": [],
+      "status": "tbr",
+      "format": "Ebook",
+      "pages": 280,
+      "rating": 0,
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "title": "Mindfulness in plain English",
+      "author": "Henepola Gunaratana",
+      "isbn": "9780861719068",
+      "cover": "covers/mindfulness-in-plain-english.jpg",
+      "yearRead": null,
+      "reads": [],
+      "status": "tbr",
+      "format": "Ebook",
+      "pages": 208,
+      "rating": 0,
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "title": "Attached",
+      "author": "Amir Levine, Rachel Heller",
+      "isbn": "9781529032178",
+      "cover": "covers/attached.jpg",
+      "yearRead": null,
+      "reads": [],
+      "status": "tbr",
+      "format": "Ebook",
+      "pages": 294,
+      "rating": 0,
+      "tags": [],
+      "notes": ""
+    },
+    {
       "title": "The Power of Now",
       "author": "Eckhart Tolle",
       "isbn": "9781514293263",
@@ -47,9 +89,14 @@ window.BOOKSHELF_DATA = {
       "author": "Dan Harris",
       "isbn": "9780062265425",
       "cover": "covers/10-happier.jpg",
-      "yearRead": null,
-      "reads": [],
-      "status": "tbr",
+      "yearRead": 2026,
+      "reads": [
+        {
+          "started": "2026-12-21",
+          "finished": ""
+        }
+      ],
+      "status": "reading",
       "format": "Ebook",
       "pages": 237,
       "rating": 0,
@@ -65,13 +112,13 @@ window.BOOKSHELF_DATA = {
       "reads": [
         {
           "started": "2026-12-13",
-          "finished": ""
+          "finished": "2026-12-20"
         }
       ],
-      "status": "reading",
+      "status": "read",
       "format": "Ebook",
       "pages": 302,
-      "rating": 0,
+      "rating": 4,
       "tags": [],
       "notes": ""
     },
