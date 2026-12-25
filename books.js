@@ -37,9 +37,14 @@ window.BOOKSHELF_DATA = {
       "author": "Amir Levine, Rachel Heller",
       "isbn": "9781529032178",
       "cover": "covers/attached.jpg",
-      "yearRead": null,
-      "reads": [],
-      "status": "tbr",
+      "yearRead": 2026,
+      "reads": [
+        {
+          "started": "2026-12-25",
+          "finished": ""
+        }
+      ],
+      "status": "reading",
       "format": "Ebook",
       "pages": 294,
       "rating": 0,
@@ -66,25 +71,6 @@ window.BOOKSHELF_DATA = {
       "notes": ""
     },
     {
-      "title": "How Not to Be Wrong",
-      "author": "Jordan Ellenberg",
-      "isbn": "9788537814215",
-      "cover": "covers/how-not-to-be-wrong.jpg",
-      "yearRead": 2025,
-      "reads": [
-        {
-          "started": "2025-11-30",
-          "finished": ""
-        }
-      ],
-      "status": "dnf",
-      "format": "Print",
-      "pages": 468,
-      "rating": 0,
-      "tags": [],
-      "notes": ""
-    },
-    {
       "title": "10% Happier",
       "author": "Dan Harris",
       "isbn": "9780062265425",
@@ -93,13 +79,13 @@ window.BOOKSHELF_DATA = {
       "reads": [
         {
           "started": "2026-12-21",
-          "finished": ""
+          "finished": "2026-12-24"
         }
       ],
-      "status": "reading",
+      "status": "read",
       "format": "Ebook",
       "pages": 237,
-      "rating": 0,
+      "rating": 4.5,
       "tags": [],
       "notes": ""
     },
@@ -252,6 +238,25 @@ window.BOOKSHELF_DATA = {
       "format": "Print",
       "pages": 306,
       "rating": 3,
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "title": "How Not to Be Wrong",
+      "author": "Jordan Ellenberg",
+      "isbn": "9788537814215",
+      "cover": "covers/how-not-to-be-wrong.jpg",
+      "yearRead": 2025,
+      "reads": [
+        {
+          "started": "2025-11-30",
+          "finished": ""
+        }
+      ],
+      "status": "dnf",
+      "format": "Print",
+      "pages": 468,
+      "rating": 0,
       "tags": [],
       "notes": ""
     },
